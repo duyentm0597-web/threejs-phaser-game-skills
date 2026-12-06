@@ -17,7 +17,7 @@ that adds a parallel suite of skills for building **Phaser 3 (2D)** browser game
 ├── skills/                # Three.js (3D) skills — upstream, untouched
 ├── install.sh             # upstream Three.js installer
 ├── phaser/                # Phaser (2D) skills — added by this fork
-│   ├── skills/            # the 9 phaser-* skills
+│   ├── skills/            # the 10 Phaser 2D skills
 │   ├── install.sh         # Phaser installer
 │   ├── README.md          # Phaser suite docs
 │   └── docs/              # design spec + 3D→2D translation brief
@@ -58,7 +58,7 @@ git merge upstream/main        # or: git rebase upstream/main
 git remote add upstream https://github.com/majidmanzarpour/threejs-game-skills.git
 ```
 
-## The Phaser suite (9 skills)
+## The Phaser suite (10 skills)
 
 | Skill | Role |
 | --- | --- |
@@ -71,6 +71,7 @@ git remote add upstream https://github.com/majidmanzarpour/threejs-game-skills.g
 | `phaser-sprite-generator` | Spritesheets, tilesets, atlases (Gemini image API + local slice/pack) |
 | `phaser-image-generator` | Concepts, backgrounds, skies, decals, icons, GUI art (Gemini) |
 | `phaser-audio-generator` | SFX, ambience, UI sounds, voice (ElevenLabs) |
+| `living-npc-animation` | Restaurant guests, servers, cooks, delivery couriers, navigation, reservations, and time scaling |
 
 ### Optional API keys
 
