@@ -106,6 +106,7 @@ bash ~/.agents/skills/phaser-game-director/scripts/probe_asset_credentials.sh
 - `phaser-sprite-generator`: spritesheets, tilesets, atlases, character/object/tile sprites, palette consistency (Gemini art → slice/pack).
 - `phaser-image-generator`: Gemini image generation for concepts, textures, backgrounds, skies, icons, logos, GUI art, and title/menu art.
 - `phaser-audio-generator`: ElevenLabs-backed SFX, ambience, UI sounds, voice/TTS, voice conversion, cleanup, and Phaser audio integration.
+- `living-npc-animation`: Continuous restaurant guests, server, chef, and courier movement; pathfinding, reservations, work queues, and simulation-speed handling.
 
 ## Packaged Resources
 
