@@ -1,6 +1,6 @@
 ---
 name: phaser-game-director
-description: "Primary entrypoint for complete Phaser 3 (2D) browser game creation, premium iteration, and automatic phase orchestration. Use by default for build-a-game, upgrade, polish, premium, AAA, high-fidelity, from-scratch, platformer, top-down, arcade, action, shoot-em-up, shmup, roguelike, brick/breakout, runner, puzzle, release-ready, or showcase requests. For broad work, first load sibling public skill files for gameplay systems, AAA graphics, UI, debug/profile, and QA/release. For premium games with characters, enemies, bosses, vehicles, ships, weapons, tilesets, signature props, backgrounds, skies, decals, logos, icons, GUI art, audio/SFX/voice needs, or less-basic graphics, phaser-sprite-generator, phaser-image-generator, and/or phaser-audio-generator are optional enhancements you can reach for when generated assets would materially improve the result and the user wants them; procedural/local/hand-made assets are always a complete, fully acceptable answer. Keep skill-loading, reference, asset-sourcing, and phase-execution ledgers so users do not choose skills manually."
+description: "Primary entrypoint for complete Phaser 3 (2D) browser game creation, premium iteration, and automatic phase orchestration. Use by default for build-a-game, upgrade, polish, premium, AAA, high-fidelity, from-scratch, platformer, top-down, arcade, action, shoot-em-up, shmup, roguelike, brick/breakout, runner, puzzle, restaurant tycoon, restaurant management simulation, NPC service workflows, release-ready, or showcase requests. For broad work, first load sibling public skill files for gameplay systems, AAA graphics, UI, debug/profile, and QA/release. For premium games with characters, enemies, bosses, vehicles, ships, weapons, tilesets, signature props, backgrounds, skies, decals, logos, icons, GUI art, audio/SFX/voice needs, or less-basic graphics, phaser-sprite-generator, phaser-image-generator, and/or phaser-audio-generator are optional enhancements you can reach for when generated assets would materially improve the result and the user wants them; procedural/local/hand-made assets are always a complete, fully acceptable answer. Keep skill-loading, reference, asset-sourcing, and phase-execution ledgers so users do not choose skills manually."
 ---
 
 # Phaser Game Director
@@ -22,6 +22,12 @@ For complete, premium, AAA, polished, high-fidelity, showcase, from-scratch, upg
 - `phaser-game-ui-designer/SKILL.md`
 - `phaser-debug-profiler/SKILL.md`
 - `phaser-qa-release/SKILL.md`
+
+For Restaurant Tycoon, restaurant management simulations, or service/courier NPC workflows, also load:
+
+- `living-npc-animation/SKILL.md`
+
+For focused NPC movement or restaurant workflow requests, load this specialist and `phaser-qa-release/SKILL.md`.
 
 For premium, AAA, high-fidelity, showcase, complete, release-ready, or "less basic" game work, this skill is an optional enhancement when the game includes or should include high-value 2D art assets: generated spritesheets, animation frame sets, texture atlases, tilesets, characters, enemies, bosses, buildings, vehicles, ships, weapons, signature props, complex pickups, or hero environment tiles. Procedural Phaser Graphics is a complete answer; optionally load this skill if you want generated art and the user is open to it:
 
@@ -106,6 +112,7 @@ References are not optional enrichment. They are phase-entry gates. For broad ga
 Required phase references:
 
 - Gameplay systems: `phaser-gameplay-systems/references/gameplay-workflows.md`
+- Restaurant NPC movement, reservations, workflow, and time scaling, when in scope: `living-npc-animation/references/movement-navigation.md`, `living-npc-animation/references/restaurant-workflows.md`, and `living-npc-animation/references/time-and-validation.md`
 - Physics selection, when physics/collision-heavy gameplay is in scope: `phaser-gameplay-systems/references/physics-engine-selection.md`
 - New game completion checklist, when creating a game or first playable slice: `phaser-gameplay-systems/references/checklists/new-game-definition-of-done.md`
 - Genre premium checklist, when building or upgrading a platformer/top-down/arcade game: `phaser-gameplay-systems/references/checklists/platformer-premium-quality.md`
